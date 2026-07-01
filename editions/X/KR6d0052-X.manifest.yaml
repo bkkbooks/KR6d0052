@@ -1,0 +1,74 @@
+canonical_identifier: bkk:krp/KR6d0052/X/v1
+canonical_location: https://kanripo.org/bkk/KR6d0052/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀音經玄義記會本
+  identifiers:
+    krp: KR6d0052
+    cbeta: X35n0642
+    cbeta_old_id: X35n0642
+    authorityid: CA0005004
+    json_key: X0642
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X35/X35n0642.xml
+    old_id: X35n0642
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0052_000-X.yaml, hash: 'sha256:a794e73ea1f88294b98a3264c08db53b35cd6936a1f9e7f7d76743bacb14ac09'}
+  - {seq: 1, filename: KR6d0052_001-X.yaml, hash: 'sha256:db685f0e7fd1f0e1cf1f610681f3c1f858a335f348bf7ee8d013f2d418d39217'}
+  - {seq: 2, filename: KR6d0052_002-X.yaml, hash: 'sha256:268b0086404d391f821372cecec8b41185cea354f2b9909bffe259ff76a705b0'}
+  - {seq: 3, filename: KR6d0052_003-X.yaml, hash: 'sha256:042fa1ee721deb439d9bc434205d0e94e052d4a52c587ee35649773a213bed07'}
+  - {seq: 4, filename: KR6d0052_004-X.yaml, hash: 'sha256:1be49dbec300950a1ba70fa6ea41723c7a56c37bd43544d87fd73811a06d9aaa'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0052_000-X.markers.yaml, hash: 'sha256:27ef8138ce8b50c62f861aec223bad3666cb8ad2a76eec68afaea1f36e32c5a6'}
+  - {seq: 1, role: markers, filename: assets/KR6d0052_001-X.markers.yaml, hash: 'sha256:c3b882adcb94aa5fcee4e73c33248cb9d0e3d4d609f46170d69dbddd1094a6ce'}
+  - {seq: 2, role: markers, filename: assets/KR6d0052_002-X.markers.yaml, hash: 'sha256:5398d64ce2e189dc5c050d679a5c967e09b72d6bf1b262522393f2a68f8c10b0'}
+  - {seq: 3, role: markers, filename: assets/KR6d0052_003-X.markers.yaml, hash: 'sha256:cae8fbbaa2e4ed20ffb8172e5472107af32361f903933e0b7de64fe4f5bb0682'}
+  - {seq: 4, role: markers, filename: assets/KR6d0052_004-X.markers.yaml, hash: 'sha256:0112023971aeab1b9d82fdf960a2d956af65733271bb73f0217191a63dd59528'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0052_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 15162
+  label: 觀世音菩薩普門品玄義記會本卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0052_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 20569
+  label: 觀世音菩薩普門品玄義記會本卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0052_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 14928
+  label: 觀世音菩薩普門品玄義記會本卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0052_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 14053
+  label: 觀世音菩薩普門品玄義記會本卷第四
+  type: juan
+  level: 1
+hash: sha256:a8c42488357df529a1dc25b59396f9da0a302a2e2a7a737f7f1be695b857b50d

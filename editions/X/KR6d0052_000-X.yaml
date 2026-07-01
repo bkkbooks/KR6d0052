@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0052/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀音經玄義記會本
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X35/X35n0642.xml
+    old_id: X35n0642
+hash: sha256:a794e73ea1f88294b98a3264c08db53b35cd6936a1f9e7f7d76743bacb14ac09
